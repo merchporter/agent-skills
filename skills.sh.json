@@ -1,0 +1,31 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Source and request",
+      "skills": [
+        "merch-sourcing",
+        "print-shop-finder",
+        "merch-rfq"
+      ]
+    },
+    {
+      "title": "Plan quantities and delivery",
+      "skills": [
+        "company-swag",
+        "employee-welcome-kits",
+        "conference-swag",
+        "merch-budget-optimizer",
+        "custom-apparel"
+      ]
+    },
+    {
+      "title": "Compare and review",
+      "skills": [
+        "printer-quote-comparison",
+        "merch-order-review"
+      ]
+    }
+  ]
+}
